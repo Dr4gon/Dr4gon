@@ -63,9 +63,9 @@ let XP = {
 
 ## Learning
 
-* I'm playing around with AI image generation and OpenAI 
+* Using a local hardened harnesses such as PI, DeepSeek, and Hermes for daily work
 * Setting up infrastructure myself and connecting the dots from webserver to open-source apps
-* Shell navigation and hacks
+* Hardening security on servers, IP routing, Docker debugging
 
 ## Configs
 
@@ -73,3 +73,4 @@ let XP = {
 * [VS Code - Prettier](https://github.com/Dr4gon/Dr4gon/blob/master/.prettierrc.json)
 * [Gitignore](https://github.com/Dr4gon/Dr4gon/blob/master/.gitignore)
 * [.bashrc - in progress..]
+* [Agent.md - in progress..] 
